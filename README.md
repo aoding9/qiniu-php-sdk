@@ -5,7 +5,7 @@
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg)](LICENSE)
 [![Latest Stable Version](https://img.shields.io/packagist/v/aoding9/qiniu-php-sdk.svg)](https://packagist.org/packages/aoding9/qiniu-php-sdk)
 [![Total Downloads](https://img.shields.io/packagist/dt/aoding9/qiniu-php-sdk.svg)](https://packagist.org/packages/aoding9/qiniu-php-sdk)
-<img src="https://img.shields.io/badge/PHP-%3E%3D7.1%20(incl.%208.5)-59a9f8.svg?style=flat" />
+<img src="https://img.shields.io/badge/PHP-8.5+-59a9f8.svg?style=flat" />
 
 ## 安装
 
@@ -17,7 +17,7 @@ $ composer require aoding9/qiniu-php-sdk
 
 | Qiniu SDK版本 | PHP 版本 |
 |:--------------------:|:-----------------------------------------------:|
-| 7.x（本 fork） | cURL extension，`composer.json` 约束 `>=7.1`，含 **7.1–8.5** |
+| 7.15.0 起（本 fork） | PHP **^8.5**，需 cURL 扩展 |
 | 官方 7.x | cURL extension，约 5.3–5.6、7.0–7.4、8.0–8.1 |
 | 6.x | cURL extension，5.2–5.6 |
 
